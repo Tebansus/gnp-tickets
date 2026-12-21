@@ -1,0 +1,6 @@
+# Keep raw Ticketmaster JSON snapshots, 12.8MB geometry file, and local scripts out of the public Pages repo
+*.json
+*.py
+__pycache__/
+dashboard_template.html
+ticket_dashboard.html
